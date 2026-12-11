@@ -1,5 +1,0 @@
-{
-    background: "cream",
-    textcolor: "brown",
-    
-}
