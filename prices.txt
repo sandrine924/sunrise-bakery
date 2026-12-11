@@ -1,5 +1,5 @@
 {
-    baguette: 800,
+    baguette: 900,
     croissant: 1200,
     cake: 15000,
 }
