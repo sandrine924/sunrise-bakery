@@ -1,1 +1,4 @@
 how the data files look
+{
+    name: "Sunrise Bakery",
+}
