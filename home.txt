@@ -1,6 +1,6 @@
 how the data files look
 {
     name: "Sunrise Bakery",
-    tagline: "Fresh bread, open dairl"
+    tagline: "Fresh, local,and warm"
     owner: "Grace", 
 }
