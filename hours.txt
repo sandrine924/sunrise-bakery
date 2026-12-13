@@ -1,0 +1,4 @@
+{
+    monday: "07:00-18:00",
+    sundat: "closed",
+}
